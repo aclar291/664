@@ -16,7 +16,7 @@ As someone interested in horror films, and someone who is somewhat familiar with
 - Findings to be presented in class.
 
 ### Further Uses
-I hope to see 
+I hope to see an expansion of my original concept to analyze horror movie box office trends and reflect on the dominating fears within American culture, but I would be glad to see how data analysis might ...
 
 ### Files
 - moviedata.ipynb :
