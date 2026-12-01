@@ -16,7 +16,7 @@ As someone interested in horror films, and someone who is somewhat familiar with
 - Findings to be presented in class.
 
 ### Further Uses
-I hope to see an expansion of my original concept to analyze horror movie box office trends and reflect on the dominating fears within American culture, but I would be glad to see how data analysis might ...
+I hope to see an actual analysis along the lines of my original concept wherein someone analyzes horror movie box office trends and reflects on the dominating fears within American culture, but I would also be glad to see how data analysis of the highest grossing films might further evolve in general. Both box office revenue and contemporaneous viewer reviews provide fascinating data for a larger history of cinema. I am also interested to see how the NLTK text analysis might be used for larger plot summaries. For the purposes of this project, a single sentence summary was provided by the OMDb API. I would be interested to see how a researcher in the future might utilize the NLTK library to analyze larger paragraphs of plot. 
 
 ### Files
 - moviedata.ipynb :
