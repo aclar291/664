@@ -11,16 +11,15 @@ As someone interested in horror films, and someone who is somewhat familiar with
   - Probable that a loop function may be used to call the API, though the API parameters make creating a loop a little complicated.
 - Exported gathered data to CSV files ("2026movies" and "movies") and visualized gathered data using Pandas.
 - Sorted and cleaned CSV data using OpenRefine.
-- Analyzed textual data (plot summaries) using NLTK.
 - Analyzed the cleaned and visualized data.
 - Findings to be presented in class.
 
 ### Further Uses
-I hope to see an actual analysis along the lines of my original concept wherein someone analyzes horror movie box office trends and reflects on the dominating fears within American culture, but I would also be glad to see how data analysis of the highest grossing films might further evolve in general. Both box office revenue and contemporaneous viewer reviews provide fascinating data for a larger history of cinema. I am also interested to see how the NLTK text analysis might be used for larger plot summaries. For the purposes of this project, a single sentence summary was provided by the OMDb API. I would be interested to see how a researcher in the future might utilize the NLTK library to analyze larger paragraphs of plot. 
+I hope to see an actual analysis along the lines of my original concept wherein someone might analyze horror movie box office trends and reflect on the dominating fears within American culture, but I would also be glad to see how data analysis of the highest grossing films might further evolve in general. Box office revenue provides fascinating data which when collected could add finer details to the larger history of cinema. In terms of areas of improvement, I took some liberties in collecting the domestic grossing data for 1976 as I could not find a concrete list of more than 10 films from that year. It would be wonderful to see an expansion of this project with an emphasis on more accurate data pulls from earlier eras of cinema. I am interested in how the NLTK library might be used to analyze the language of contemporaneous viewer reviews from these eras. Qualitative, not just quantitative, data is crucial in studying the trends of a human art form. With films, it's easy to identify what people like or don't like based off of what succeeds at the box office, but I find that there is an extra layer of substance when the "why" is revealed: why somebody likes this movie, why someone else hates it, this "why" is something that I would like to see recorded and analyzed. 
 
 ### Files
 - moviedata.ipynb :
-- 2026movies :
+- 2026movies.csv :
 - movies :
 - 2026movies.ipynb :
 - allmovies.ipnyb :
