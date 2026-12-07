@@ -9,7 +9,7 @@ As someone interested in horror films, and someone who is somewhat familiar with
 ### Workflow
 - Called the OMDb API with requests.get for each individual movie from the Top 50 Highest Grossing Films of 2026, 2016, 2006, 1996, 1986, and 1976 using Python.
   - Probable that a loop function may be used to call the API, though the API parameters make creating a loop a little complicated.
-- Exported gathered data to CSV files ("2026movies" and "movies") and visualized gathered data using Pandas.
+- Exported gathered data to CSV files ("2026movies.csv", "2016movies.csv", etc...) and visualized gathered data using Pandas.
 - Sorted and cleaned CSV data using OpenRefine.
 - Analyzed the cleaned and visualized data.
 - Findings to be presented in class.
