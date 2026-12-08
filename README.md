@@ -10,6 +10,8 @@ As someone interested in horror films, and someone who is somewhat familiar with
 - Called the OMDb API with requests.get for each individual movie from the Top 50 Highest Grossing Films of 2026, 2016, 2006, 1996, 1986, and 1976 using Python.
   - Probable that a loop function may be used to call the API, though the API parameters make creating a loop a little complicated.
 - Exported gathered data to CSV files ("2026movies.csv", "2016movies.csv", etc...) and cleaned using OpenRefine.
+  - Any film that had more than 1 genre originally was altered so there was only 1 main genre, whichever was the most present.
+  - Any film from 1976 which had N/A for box office revenue was altered; box office data found from Wikipedia was inserted.
 - Visualized gathered data using Pandas.
 - Analysis to be presented in class.
 
