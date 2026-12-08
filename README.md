@@ -21,7 +21,7 @@ I hope to see an actual analysis along the lines of my original concept wherein 
 - **Clean CSVs Folder:** This folder contains the cleaned CSVs with data on the top 50 movies of 1976, 1986, 1996, 2006, 2016, and 2026. 
 - **Visualized Charts Folder:** This folder contains some of the key charts that visualize the CSV data.
 - **Workbooks with Pandas Folder:** This folder contains the workbooks where the visualized charts were created, and where I played around a bit with visualizing.
-- **76to26movies:** A large CSV file containing the film data from 1976-2026.
+- **76to26movies.csv:** A large CSV file containing the raw/unclean film data from 1976-2026.
 - **movie_data.ipynb:** The workbook containing the call requests from the OMDb API and early experiments with Pandas.
 - **moviecharts.ipynb:** The workbook with key visualized Pandas charts (charts can be found in Visualized Charts Folder). 
 - **README.md:** Where the details of this project can be found!
